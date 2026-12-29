@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "20bd76ef2e3e2bc5e6ec4c24ca53d696c0fb1997",
+    "author": "Kristof Haneca <Kristof.Haneca@vlaanderen.be>",
+    "time": "2026-12-29T16:05:03Z",
+    "files": 3,
+    "merge": true,
+    "message": "Merge pull request #46 from louisverschuren:fix/sgc-for-plot\n\nMark years without a comparison as `FALSE` in `sgc_for_plot()`"
+  },
+  "repo": "https://github.com/ropensci/fellingdater",
+  "pkg": "fellingdater",
+  "time": "2026-12-29T17:09:31Z"
+}
